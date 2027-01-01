@@ -151,10 +151,6 @@ class SumanPaudel:
 <a href="https://github.com/p-sumann/music-recommender">
 <img src="https://img.shields.io/badge/🎵_music--recommender-ML--powered_music_recommendations-58a6ff?style=for-the-badge&labelColor=0d1117" />
 </a>
-<br/>
-<a href="https://github.com/p-sumann/rag-based-news-application">
-<img src="https://img.shields.io/badge/📰_rag--news--app-RAG--based_news_retrieval_&_QA-58a6ff?style=for-the-badge&labelColor=0d1117" />
-</a>
 
 </div>
 
